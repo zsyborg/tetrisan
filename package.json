@@ -1,0 +1,18 @@
+{
+  "name": "tetrisan",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "dev:main": "pnpm run dev --workspace=apps/web",
+  "dev:vite": "pnpm run dev --workspace=apps/game",
+  "build:main": "pnpm run build --workspace=apps/web",
+  "build:vite": "pnpm run build --workspace=apps/game"
+},
+"workspaces": [
+  "apps/*"
+],
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
